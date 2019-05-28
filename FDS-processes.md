@@ -1,4 +1,3 @@
-# FDS Processes
 ## Introduction
 This document describes the processes when developing, testing af releasing new versions on dkfds.
 ## Development
